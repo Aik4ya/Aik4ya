@@ -18,9 +18,9 @@
  
 I build Android apps and the backend services behind them, and I publish everything I can as open source.
  
-- 🔭 Currently: **Confidente**, an open-source Android app
-- 🌱 Learning: project architecture and automated testing
-- 💬 Open to: collaboration on open-source projects
+- 🔭 **Currently:** Confidente, an open-source Android app, and a Roblox game
+- 🌱 **Learning:** project architecture, automated testing and game design
+- 💬 **Open to:** collaboration on open-source projects
  
 </td>
 <td width="50%" valign="top">
@@ -41,21 +41,42 @@ I build Android apps and the backend services behind them, and I publish everyth
 - **I plan for things going wrong.** The server makes daily backups, keeps the last 7 days, and includes a restore script that never overwrites existing data.
 - **I make things easy to reuse.** Confidente is MIT-licensed and built so anyone can host their own server with their own keys.
  
-## 📌 Featured project
+## 📌 Featured project: Confidente
  
 <div align="center">
  
 ### 🤖 [Confidente](https://github.com/Aik4ya/Confidente)
  
 An Android messaging app with an AI-driven fictional character, built as a self-hosted kit.
-Kotlin & Jetpack Compose on the app side, Node.js on the server, Firebase for data and auth.
  
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-A78BFA?style=flat-square)
  
 </div>
+ 
+### How it fits together
+ 
+```mermaid
+flowchart LR
+    A["📱 Android app<br/>Kotlin · Jetpack Compose"] <--> B["☁️ Firebase<br/>Firestore · Auth"]
+    B <--> C["🧩 Node.js server<br/>character's brain"]
+    C --> D["💬 DeepSeek<br/>replies & voice"]
+    C --> E["🖼️ Cloudflare / Gemini<br/>photos"]
+```
+ 
+### What's inside
+ 
+| Area | What it does |
+|---|---|
+| 🎭 **Characters** | Each character has a story, personality, friends and a city. Five ready-made examples, one per language |
+| 🗓️ **Life & memory** | Moods, daily routines, holidays by country, multi-day stories and a memory of past conversations |
+| 📸 **Photos & voice** | Photos from a personal album or generated, plus voice messages |
+| 🎲 **Mini-games** | Small games played inside the chat |
+| 🔒 **Privacy** | Export and deletion of all your data from the settings, and account creation can be turned off |
+| 🛠️ **Self-hosted** | Your own server, your own keys, a deploy script and a daily backup |
  
 ## 📊 GitHub stats
  
