@@ -27,19 +27,19 @@ I build Android apps and the backend services behind them, and I publish everyth
  
 ### 🧠 Tech stack
  
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-<img src="https://img.shields.io/badge/Luau-302B63?style=flat-square&logo=lua&logoColor=white" alt="Luau" />
-<img src="https://img.shields.io/badge/Roblox-000000?style=flat-square&logo=roblox&logoColor=white" alt="Roblox" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://skillicons.dev/icons?i=kotlin,android,nodejs,firebase,git,github,linux,bash&theme=dark&perline=4" alt="Tech stack" />
  
 </td>
 </tr>
 </table>
+ 
+## 💡 Why work with me
+ 
+- **I ship complete products, not just screens.** Confidente has an Android app (Kotlin, Jetpack Compose), a Node.js server, and Firestore security rules, all in one repository.
+- **I think about the people who use what I build.** The app follows the phone's language, in English, French, Spanish, Brazilian Portuguese and German, and its docs are written in English and French.
+- **I test my work.** The project includes unit tests, emulator tests for Firestore, and a lint and build check.
+- **I plan for things going wrong.** The server makes daily backups, keeps the last 7 days, and includes a restore script that never overwrites existing data.
+- **I make things easy to reuse.** Confidente is MIT-licensed and built so anyone can host their own server with their own keys.
  
 ## 📌 Featured project: Confidente
  
@@ -49,11 +49,11 @@ I build Android apps and the backend services behind them, and I publish everyth
  
 An Android messaging app with an AI-driven fictional character, built as a self-hosted kit.
  
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek" />
-<img src="https://img.shields.io/badge/License-MIT-A78BFA?style=flat-square" alt="License: MIT" />
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-A78BFA?style=flat-square)
  
 </div>
  
@@ -77,14 +77,6 @@ flowchart LR
 | 🎲 **Mini-games** | Small games played inside the chat |
 | 🔒 **Privacy** | Export and deletion of all your data from the settings, and account creation can be turned off |
 | 🛠️ **Self-hosted** | Your own server, your own keys, a deploy script and a daily backup |
- 
-## 💡 Why work with me
- 
-- **I ship complete products, not just screens.** Confidente has an Android app (Kotlin, Jetpack Compose), a Node.js server, and Firestore security rules, all in one repository.
-- **I think about the people who use what I build.** The app follows the phone's language, in English, French, Spanish, Brazilian Portuguese and German, and its docs are written in English and French.
-- **I test my work.** The project includes unit tests, emulator tests for Firestore, and a lint and build check.
-- **I plan for things going wrong.** The server makes daily backups, keeps the last 7 days, and includes a restore script that never overwrites existing data.
-- **I make things easy to reuse.** Confidente is MIT-licensed and built so anyone can host their own server with their own keys.
  
 ## 📊 GitHub stats
  
