@@ -10,84 +10,87 @@
  
 <br>
  
-<table>
-<tr>
-<td width="50%" valign="top">
- 
-### 👋 About me
+## About
  
 I build Android apps and the backend services behind them, and I publish everything I can as open source.
  
-- 🔭 **Currently:** Confidente, an open-source Android app, and a Roblox game
-- 🌱 **Learning:** project architecture, automated testing and game design
-- 💬 **Open to:** collaboration on open-source projects
+**Currently:** Confidente, an open-source Android app, and a Roblox game.
+**Learning:** project architecture, automated testing and game design.
+**Open to:** collaboration on open-source projects.
  
-</td>
-<td width="50%" valign="top">
+<br>
  
-### 🧠 Tech stack
+## Tech stack
  
-<img src="https://skillicons.dev/icons?i=kotlin,android,nodejs,firebase,git,github,linux,bash&theme=dark&perline=4" alt="Tech stack" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
  
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/Luau-302B63?style=for-the-badge&logo=lua&logoColor=white" alt="Luau" />
+  <img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
  
-## 💡 Why work with me
+<br>
  
-- **I ship complete products, not just screens.** Confidente has an Android app (Kotlin, Jetpack Compose), a Node.js server, and Firestore security rules, all in one repository.
-- **I think about the people who use what I build.** The app follows the phone's language, in English, French, Spanish, Brazilian Portuguese and German, and its docs are written in English and French.
-- **I test my work.** The project includes unit tests, emulator tests for Firestore, and a lint and build check.
-- **I plan for things going wrong.** The server makes daily backups, keeps the last 7 days, and includes a restore script that never overwrites existing data.
-- **I make things easy to reuse.** Confidente is MIT-licensed and built so anyone can host their own server with their own keys.
- 
-## 📌 Featured project: Confidente
+## Featured project
  
 <div align="center">
  
-### 🤖 [Confidente](https://github.com/Aik4ya/Confidente)
+### [Confidente](https://github.com/Aik4ya/Confidente)
  
 An Android messaging app with an AI-driven fictional character, built as a self-hosted kit.
  
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
-![License: MIT](https://img.shields.io/badge/License-MIT-A78BFA?style=flat-square)
+<img src="https://img.shields.io/badge/License-MIT-A78BFA?style=flat-square" alt="License: MIT" />
+<img src="https://img.shields.io/badge/Languages-5-A78BFA?style=flat-square" alt="5 languages" />
  
 </div>
  
-### How it fits together
- 
 ```mermaid
 flowchart LR
-    A["📱 Android app<br/>Kotlin · Jetpack Compose"] <--> B["☁️ Firebase<br/>Firestore · Auth"]
-    B <--> C["🧩 Node.js server<br/>character's brain"]
-    C --> D["💬 DeepSeek<br/>replies & voice"]
-    C --> E["🖼️ Cloudflare / Gemini<br/>photos"]
+    A["📱 Android app"] <--> B["☁️ Firebase"]
+    B <--> C["🧩 Node.js server"]
+    C --> D["💬 DeepSeek"]
+    C --> E["🖼️ Cloudflare / Gemini"]
 ```
- 
-### What's inside
  
 | Area | What it does |
 |---|---|
-| 🎭 **Characters** | Each character has a story, personality, friends and a city. Five ready-made examples, one per language |
-| 🗓️ **Life & memory** | Moods, daily routines, holidays by country, multi-day stories and a memory of past conversations |
-| 📸 **Photos & voice** | Photos from a personal album or generated, plus voice messages |
-| 🎲 **Mini-games** | Small games played inside the chat |
-| 🔒 **Privacy** | Export and deletion of all your data from the settings, and account creation can be turned off |
-| 🛠️ **Self-hosted** | Your own server, your own keys, a deploy script and a daily backup |
+| **Characters** | A story, a personality, friends and a city, with five ready-made examples |
+| **Life & memory** | Moods, routines, holidays by country, multi-day stories and past conversations |
+| **Photos & voice** | Photos from a personal album or generated, plus voice messages |
+| **Mini-games** | Small games played inside the chat |
+| **Privacy** | Export and deletion of all your data, and account creation can be turned off |
+| **Self-hosted** | Your own server and keys, a deploy script and a daily backup |
  
-## 📊 GitHub stats
+<br>
+ 
+## Why work with me
+ 
+- **Complete products.** Confidente has an Android app, a Node.js server and Firestore security rules, all in one repository.
+- **Built for everyone.** The app follows the phone's language (English, French, Spanish, Brazilian Portuguese, German).
+- **Tested.** Unit tests, Firestore emulator tests, and lint and build checks.
+- **Ready for failure.** Daily backups, 7 days of retention and a restore script that never overwrites existing data.
+- **Easy to reuse.** MIT-licensed, and anyone can host their own server with their own keys.
+ 
+<br>
+ 
+## GitHub stats
  
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center">
  
 <img width="100%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aik4ya&show_icons=true&theme=tokyonight&hide_border=true" />
  
 </td>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center">
  
 <img width="100%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aik4ya&layout=compact&theme=tokyonight&hide_border=true" />
  
@@ -101,13 +104,11 @@ flowchart LR
  
 </div>
  
-## 📫 Let's connect
+<br>
  
 <div align="center">
  
 [![GitHub](https://img.shields.io/badge/GitHub-0f0c29?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aik4ya)
- 
-<br>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" alt="footer" />
  
