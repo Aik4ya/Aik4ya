@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aik4ya&fontSize=72&fontColor=ffffff&fontAlignY=40&animation=fadeIn" alt="Aik4ya" />
  
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&multiline=true&repeat=true&lines=Android+%26+backend+developer;Building+open-source+apps+with+Kotlin+%26+Node.js;Self-hosted%2C+privacy-minded+tooling" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&height=110&multiline=true&repeat=true&lines=Android+%26+backend+developer;Building+open-source+apps+with+Kotlin+%26+Node.js;Self-hosted%2C+privacy-minded+tooling" alt="Typing animation" />
 </a>
  
 </div>
@@ -33,6 +33,14 @@ I build Android apps and the backend services behind them, and I publish everyth
 </tr>
 </table>
  
+## 💡 Why work with me
+ 
+- **I ship complete products, not just screens.** Confidente has an Android app (Kotlin, Jetpack Compose), a Node.js server, and Firestore security rules, all in one repository.
+- **I think about the people who use what I build.** The app follows the phone's language, in English, French, Spanish, Brazilian Portuguese and German, and its docs are written in English and French.
+- **I test my work.** The project includes unit tests, emulator tests for Firestore, and a lint and build check.
+- **I plan for things going wrong.** The server makes daily backups, keeps the last 7 days, and includes a restore script that never overwrites existing data.
+- **I make things easy to reuse.** Confidente is MIT-licensed and built so anyone can host their own server with their own keys.
+ 
 ## 📌 Featured project
  
 <div align="center">
@@ -51,14 +59,24 @@ Kotlin & Jetpack Compose on the app side, Node.js on the server, Firebase for da
  
 ## 📊 GitHub stats
  
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+ 
+<img width="100%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aik4ya&show_icons=true&theme=tokyonight&hide_border=true" />
+ 
+</td>
+<td width="50%" align="center" valign="top">
+ 
+<img width="100%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aik4ya&layout=compact&theme=tokyonight&hide_border=true" />
+ 
+</td>
+</tr>
+</table>
+ 
 <div align="center">
  
-<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aik4ya&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aik4ya&layout=compact&theme=tokyonight&hide_border=true" />
- 
-<br><br>
- 
-<img alt="Streak" src="https://streak-stats.demolab.com?user=Aik4ya&theme=tokyonight&hide_border=true" />
+<img width="60%" alt="Streak" src="https://streak-stats.demolab.com?user=Aik4ya&theme=tokyonight&hide_border=true" />
  
 </div>
  
